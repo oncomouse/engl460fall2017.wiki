@@ -8,6 +8,6 @@
 
 ## Todo
 
-* List
+* ~~List~~
 * Of
 * Items
